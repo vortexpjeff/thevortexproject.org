@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-14T20:51:56Z",
+  "updated": "2026-12-14T21:22:29Z",
   "location": {
     "name": "Observatory Station"
   },
   "surface": {
-    "temp_c": 19.2,
-    "humidity_pct": 70,
-    "wind_kmh": 8.9,
-    "wind_dir": 252,
-    "pressure_hpa": 1002.3,
+    "temp_c": 18.6,
+    "humidity_pct": 71,
+    "wind_kmh": 8.0,
+    "wind_dir": 260,
+    "pressure_hpa": 1002.4,
     "cloud_pct": 100,
-    "feels_c": 19.1,
+    "feels_c": 18.5,
     "precip_mm": 0.0,
     "weather_code": 3,
     "today_max": 19.9,
@@ -19,11 +19,6 @@
     "sunset": "2026-12-14T17:20",
     "precip_sum_mm": 0.4,
     "wind_hourly": [
-      {
-        "h": "16:00",
-        "w": 7.6,
-        "g": 32.8
-      },
       {
         "h": "17:00",
         "w": 5.6,
@@ -48,51 +43,56 @@
         "h": "21:00",
         "w": 12.4,
         "g": 18.0
+      },
+      {
+        "h": "22:00",
+        "w": 6.4,
+        "g": 6.1
       }
     ]
   },
   "air_quality": {
-    "us_aqi": 24,
-    "pm25": 1.6,
-    "pm10": 1.7,
-    "ozone": 69.0,
-    "no2": 2.5
+    "us_aqi": 25,
+    "pm25": 1.7,
+    "pm10": 1.8,
+    "ozone": 68.0,
+    "no2": 3.2
   },
   "ionosphere": {
-    "tec": 18.475358659896038,
-    "hmf2_km": 250.51631066927837,
-    "anomaly": -3.0499582838473778
+    "tec": 17.609354987579945,
+    "hmf2_km": 252.7407839083291,
+    "anomaly": -2.262743954927668
   },
   "magnetosphere": {
-    "kp_now": 2.67,
-    "kp_24h_min": 0.7,
+    "kp_now": 2.33,
+    "kp_24h_min": 2.0,
     "kp_24h_max": 2.7,
-    "kp_24h_mean": 2.2,
-    "kp_time": "2026-12-14T15:00:00",
-    "kp_1m": 2.0,
-    "dst_nt": -37.1,
+    "kp_24h_mean": 2.4,
+    "kp_time": "2026-12-14T18:00:00",
+    "kp_1m": 1.0,
+    "dst_nt": -36.6,
     "dst_flag": "quiet"
   },
   "solar_wind": {
-    "bt_nt": 7.17,
-    "bz_gse_nt": -4.78,
-    "bz_gsm_nt": -4.48,
-    "bz_nt": -4.48,
-    "time": "2026-12-14T20:48:00Z",
+    "bt_nt": 7.89,
+    "bz_gse_nt": -3.19,
+    "bz_gsm_nt": -2.86,
+    "bz_nt": -2.86,
+    "time": "2026-12-14T21:18:00Z",
     "source": "SOLAR1",
-    "speed_kms": 409.58,
-    "density": 3.31,
-    "temp_k": 151349.0,
+    "speed_kms": 385.5,
+    "density": 1.49,
+    "temp_k": 109933.0,
     "bz_flag": "mild southward"
   },
   "sun": {
-    "xray_flux": 4.62e-07,
+    "xray_flux": 4.963e-07,
     "xray_peak": 5.2994e-06,
     "xray_class": "B",
     "xray_peak_class": "C",
     "latest_flare": "B4.3\u2192B8.5",
-    "flare_time": "2026-12-14T20:49:00Z",
-    "proton_flux_pfu": 0.2,
+    "flare_time": "2026-12-14T21:18:00Z",
+    "proton_flux_pfu": 0.3,
     "sep_warning": false,
     "f107": 99.0,
     "active_regions": 0,
@@ -100,7 +100,7 @@
   },
   "space_weather": {
     "scales": {
-      "issued": "2026-12-14T20:50:00",
+      "issued": "2026-12-14T21:21:00",
       "current": {
         "r": 0,
         "s": 0,
@@ -143,9 +143,9 @@
       }
     },
     "aurora": {
-      "observation": "2026-12-14T20:42:00Z",
-      "forecast": "2026-12-14T21:46:00Z",
-      "nh_max_probability": 48.0
+      "observation": "2026-12-14T21:17:00Z",
+      "forecast": "2026-12-14T22:22:00Z",
+      "nh_max_probability": 44.0
     },
     "forecast": {
       "issued": "2026-12-14T00:00:00Z",
@@ -269,10 +269,6 @@
     "trends": {
       "kp": [
         {
-          "time": "2026-12-13T18:00:00",
-          "value": 0.67
-        },
-        {
           "time": "2026-12-13T21:00:00",
           "value": 2.0
         },
@@ -299,202 +295,206 @@
         {
           "time": "2026-12-14T15:00:00",
           "value": 2.67
+        },
+        {
+          "time": "2026-12-14T18:00:00",
+          "value": 2.33
         }
       ],
       "dst": [
         {
-          "time": "2026-12-14T21:12:00",
-          "value": -34.781898
+          "time": "2026-12-14T21:43:00",
+          "value": -37.251099
         },
         {
-          "time": "2026-12-14T21:13:00",
-          "value": -34.728199
+          "time": "2026-12-14T21:44:00",
+          "value": -37.139198
         },
         {
-          "time": "2026-12-14T21:14:00",
-          "value": -34.880199
+          "time": "2026-12-14T21:45:00",
+          "value": -37.467701
         },
         {
-          "time": "2026-12-14T21:15:00",
-          "value": -35.0187
+          "time": "2026-12-14T21:46:00",
+          "value": -37.161499
         },
         {
-          "time": "2026-12-14T21:16:00",
-          "value": -35.294701
+          "time": "2026-12-14T21:47:00",
+          "value": -37.3922
         },
         {
-          "time": "2026-12-14T21:17:00",
-          "value": -35.502602
+          "time": "2026-12-14T21:48:00",
+          "value": -37.219101
         },
         {
-          "time": "2026-12-14T21:18:00",
-          "value": -35.508499
+          "time": "2026-12-14T21:49:00",
+          "value": -37.095299
         },
         {
-          "time": "2026-12-14T21:19:00",
-          "value": -35.433701
+          "time": "2026-12-14T21:50:00",
+          "value": -36.856499
         },
         {
-          "time": "2026-12-14T21:20:00",
-          "value": -35.416698
+          "time": "2026-12-14T21:51:00",
+          "value": -36.658901
         },
         {
-          "time": "2026-12-14T21:21:00",
-          "value": -35.532501
+          "time": "2026-12-14T21:52:00",
+          "value": -36.439301
         },
         {
-          "time": "2026-12-14T21:22:00",
-          "value": -35.6721
+          "time": "2026-12-14T21:53:00",
+          "value": -36.126801
         },
         {
-          "time": "2026-12-14T21:23:00",
-          "value": -35.8344
+          "time": "2026-12-14T21:54:00",
+          "value": -35.806198
         },
         {
-          "time": "2026-12-14T21:24:00",
-          "value": -36.080898
+          "time": "2026-12-14T21:55:00",
+          "value": -35.612202
         },
         {
-          "time": "2026-12-14T21:25:00",
-          "value": -36.183899
+          "time": "2026-12-14T21:56:00",
+          "value": -35.535999
         },
         {
-          "time": "2026-12-14T21:26:00",
-          "value": -36.160599
+          "time": "2026-12-14T21:57:00",
+          "value": -35.408699
         },
         {
-          "time": "2026-12-14T21:27:00",
-          "value": -35.970798
+          "time": "2026-12-14T21:58:00",
+          "value": -35.479599
         },
         {
-          "time": "2026-12-14T21:28:00",
-          "value": -36.163799
+          "time": "2026-12-14T21:59:00",
+          "value": -35.715
         },
         {
-          "time": "2026-12-14T21:29:00",
-          "value": -36.502201
+          "time": "2026-12-14T22:00:00",
+          "value": -35.804901
         },
         {
-          "time": "2026-12-14T21:30:00",
-          "value": -36.463001
+          "time": "2026-12-14T22:01:00",
+          "value": -35.857498
         },
         {
-          "time": "2026-12-14T21:31:00",
-          "value": -36.174999
+          "time": "2026-12-14T22:02:00",
+          "value": -35.709499
         },
         {
-          "time": "2026-12-14T21:32:00",
-          "value": -36.0854
+          "time": "2026-12-14T22:03:00",
+          "value": -36.014198
         },
         {
-          "time": "2026-12-14T21:33:00",
-          "value": -36.033298
+          "time": "2026-12-14T22:04:00",
+          "value": -35.6688
         },
         {
-          "time": "2026-12-14T21:34:00",
-          "value": -36.5406
+          "time": "2026-12-14T22:05:00",
+          "value": -36.261501
         },
         {
-          "time": "2026-12-14T21:35:00",
-          "value": -37.121601
+          "time": "2026-12-14T22:06:00",
+          "value": -36.607399
         }
       ],
       "xray": [
         {
-          "time": "2026-12-14T20:26:00Z",
-          "value": 5.148865511728218e-07
+          "time": "2026-12-14T20:56:00Z",
+          "value": 4.962357138538209e-07
         },
         {
-          "time": "2026-12-14T20:27:00Z",
-          "value": 5.104175215819851e-07
+          "time": "2026-12-14T20:57:00Z",
+          "value": 5.037307460042939e-07
         },
         {
-          "time": "2026-12-14T20:28:00Z",
-          "value": 5.039213419877342e-07
+          "time": "2026-12-14T20:58:00Z",
+          "value": 5.160482032806613e-07
         },
         {
-          "time": "2026-12-14T20:29:00Z",
-          "value": 4.97812834510114e-07
+          "time": "2026-12-14T20:59:00Z",
+          "value": 5.203487489779945e-07
         },
         {
-          "time": "2026-12-14T20:30:00Z",
-          "value": 4.959013608640817e-07
+          "time": "2026-12-14T21:00:00Z",
+          "value": 5.201561066314753e-07
         },
         {
-          "time": "2026-12-14T20:31:00Z",
-          "value": 4.94039397835877e-07
+          "time": "2026-12-14T21:01:00Z",
+          "value": 5.178015953788417e-07
         },
         {
-          "time": "2026-12-14T20:32:00Z",
-          "value": 4.926449719278025e-07
+          "time": "2026-12-14T21:02:00Z",
+          "value": 5.116783654557366e-07
         },
         {
-          "time": "2026-12-14T20:33:00Z",
-          "value": 4.880786264038761e-07
+          "time": "2026-12-14T21:03:00Z",
+          "value": 5.05581908782915e-07
         },
         {
-          "time": "2026-12-14T20:34:00Z",
-          "value": 4.852093411500391e-07
+          "time": "2026-12-14T21:04:00Z",
+          "value": 4.989080935047241e-07
         },
         {
-          "time": "2026-12-14T20:35:00Z",
-          "value": 4.812713996216189e-07
+          "time": "2026-12-14T21:05:00Z",
+          "value": 4.934207709084149e-07
         },
         {
-          "time": "2026-12-14T20:36:00Z",
-          "value": 4.784060365636833e-07
+          "time": "2026-12-14T21:06:00Z",
+          "value": 4.897748908661015e-07
         },
         {
-          "time": "2026-12-14T20:37:00Z",
-          "value": 4.739148948829097e-07
+          "time": "2026-12-14T21:07:00Z",
+          "value": 4.845347802984179e-07
         },
         {
-          "time": "2026-12-14T20:38:00Z",
-          "value": 4.771730459651735e-07
+          "time": "2026-12-14T21:08:00Z",
+          "value": 4.835418394577573e-07
         },
         {
-          "time": "2026-12-14T20:39:00Z",
-          "value": 4.777857043336553e-07
+          "time": "2026-12-14T21:09:00Z",
+          "value": 4.807488949154504e-07
         },
         {
-          "time": "2026-12-14T20:40:00Z",
-          "value": 4.708060998837027e-07
+          "time": "2026-12-14T21:10:00Z",
+          "value": 4.804572881766944e-07
         },
         {
-          "time": "2026-12-14T20:41:00Z",
-          "value": 4.66581468572258e-07
+          "time": "2026-12-14T21:11:00Z",
+          "value": 4.77132402920688e-07
         },
         {
-          "time": "2026-12-14T20:42:00Z",
-          "value": 4.640733095584437e-07
+          "time": "2026-12-14T21:12:00Z",
+          "value": 4.775272373080952e-07
         },
         {
-          "time": "2026-12-14T20:43:00Z",
-          "value": 4.6869487846379343e-07
+          "time": "2026-12-14T21:13:00Z",
+          "value": 4.802212174581655e-07
         },
         {
-          "time": "2026-12-14T20:44:00Z",
-          "value": 4.6762556848989334e-07
+          "time": "2026-12-14T21:14:00Z",
+          "value": 4.825747623726784e-07
         },
         {
-          "time": "2026-12-14T20:45:00Z",
-          "value": 4.6402854536609084e-07
+          "time": "2026-12-14T21:15:00Z",
+          "value": 4.858097781834658e-07
         },
         {
-          "time": "2026-12-14T20:46:00Z",
-          "value": 4.61804035012392e-07
+          "time": "2026-12-14T21:16:00Z",
+          "value": 4.915773388347588e-07
         },
         {
-          "time": "2026-12-14T20:47:00Z",
-          "value": 4.617375850557437e-07
+          "time": "2026-12-14T21:17:00Z",
+          "value": 4.970671056980791e-07
         },
         {
-          "time": "2026-12-14T20:48:00Z",
-          "value": 4.6107166440378933e-07
+          "time": "2026-12-14T21:18:00Z",
+          "value": 4.995314952793706e-07
         },
         {
-          "time": "2026-12-14T20:49:00Z",
-          "value": 4.620359845830535e-07
+          "time": "2026-12-14T21:19:00Z",
+          "value": 4.963332571605861e-07
         }
       ]
     }
@@ -544,7 +544,7 @@
   "iss_pass": null,
   "alerts": [],
   "birds": {
-    "detections_24h": 215,
+    "detections_24h": 202,
     "species_count": 11,
     "top_species": [
       {
@@ -577,39 +577,6 @@
             "key": 2493801,
             "order": "Passeriformes",
             "url": "https://www.gbif.org/species/2493801"
-          }
-        }
-      },
-      {
-        "name": "Golden-crowned Kinglet",
-        "scientific_name": "Regulus satrapa",
-        "count": 44,
-        "gbif": {
-          "seasonal": {
-            "months": [
-              9154,
-              7023,
-              7285,
-              2019,
-              368,
-              401,
-              235,
-              154,
-              368,
-              6985,
-              11310,
-              10831
-            ],
-            "scope": "Tennessee, United States",
-            "total_records": 56181
-          },
-          "taxonomy": {
-            "accepted_scientific_name": "Regulus satrapa Lichtenstein, 1823",
-            "canonical_name": "Regulus satrapa",
-            "family": "Regulidae",
-            "key": 2484591,
-            "order": "Passeriformes",
-            "url": "https://www.gbif.org/species/2484591"
           }
         }
       },
@@ -647,6 +614,39 @@
         }
       },
       {
+        "name": "Golden-crowned Kinglet",
+        "scientific_name": "Regulus satrapa",
+        "count": 42,
+        "gbif": {
+          "seasonal": {
+            "months": [
+              9154,
+              7023,
+              7285,
+              2019,
+              368,
+              401,
+              235,
+              154,
+              368,
+              6985,
+              11310,
+              10831
+            ],
+            "scope": "Tennessee, United States",
+            "total_records": 56181
+          },
+          "taxonomy": {
+            "accepted_scientific_name": "Regulus satrapa Lichtenstein, 1823",
+            "canonical_name": "Regulus satrapa",
+            "family": "Regulidae",
+            "key": 2484591,
+            "order": "Passeriformes",
+            "url": "https://www.gbif.org/species/2484591"
+          }
+        }
+      },
+      {
         "name": "American Crow",
         "scientific_name": "Corvus brachyrhynchos",
         "count": 36,
@@ -676,39 +676,6 @@
             "key": 2482507,
             "order": "Passeriformes",
             "url": "https://www.gbif.org/species/2482507"
-          }
-        }
-      },
-      {
-        "name": "White-breasted Nuthatch",
-        "scientific_name": "Sitta carolinensis",
-        "count": 12,
-        "gbif": {
-          "seasonal": {
-            "months": [
-              20656,
-              24919,
-              17773,
-              26076,
-              22167,
-              13520,
-              11581,
-              13608,
-              22985,
-              21367,
-              16877,
-              19036
-            ],
-            "scope": "Tennessee, United States",
-            "total_records": 230577
-          },
-          "taxonomy": {
-            "accepted_scientific_name": "Sitta carolinensis Latham, 1790",
-            "canonical_name": "Sitta carolinensis",
-            "family": "Sittidae",
-            "key": 2484892,
-            "order": "Passeriformes",
-            "url": "https://www.gbif.org/species/2484892"
           }
         }
       },
@@ -810,14 +777,42 @@
             "url": "https://www.gbif.org/species/2487844"
           }
         }
+      },
+      {
+        "name": "Eastern Bluebird",
+        "scientific_name": "Sialia sialis",
+        "count": 2,
+        "gbif": {
+          "seasonal": {
+            "months": [
+              26743,
+              34482,
+              34247,
+              41985,
+              39721,
+              23140,
+              20116,
+              17994,
+              20936,
+              25793,
+              22779,
+              23687
+            ],
+            "scope": "Tennessee, United States",
+            "total_records": 331656
+          },
+          "taxonomy": {
+            "accepted_scientific_name": "Sialia sialis (Linnaeus, 1758)",
+            "canonical_name": "Sialia sialis",
+            "family": "Turdidae",
+            "key": 2490941,
+            "order": "Passeriformes",
+            "url": "https://www.gbif.org/species/2490941"
+          }
+        }
       }
     ],
     "recent": [
-      {
-        "species": "Golden-crowned Kinglet",
-        "confidence": 79.6,
-        "time": "2026-12-14 15:33:45"
-      },
       {
         "species": "Golden-crowned Kinglet",
         "confidence": 80.0,
@@ -837,23 +832,15 @@
         "species": "Golden-crowned Kinglet",
         "confidence": 83.0,
         "time": "2026-12-14 15:34:45"
+      },
+      {
+        "species": "Eastern Phoebe",
+        "confidence": 72.8,
+        "time": "2026-12-14 16:11:03"
       }
     ]
   },
   "station_history": [
-    {
-      "time": "2026-12-13T20:45:11Z",
-      "wind_speed": 376.36,
-      "bz": 6.54,
-      "wind_density": 13.01,
-      "tec": 17.189937156802667,
-      "hmf2": 250.42024353492698,
-      "temp": 16.4,
-      "humidity": 61,
-      "aqi": 24,
-      "bird_detections": 289,
-      "bird_species": 13
-    },
     {
       "time": "2026-12-13T21:15:35Z",
       "wind_speed": 358.16,
@@ -1453,6 +1440,19 @@
       "humidity": 70,
       "aqi": 24,
       "bird_detections": 215,
+      "bird_species": 11
+    },
+    {
+      "time": "2026-12-14T21:22:29Z",
+      "wind_speed": 385.5,
+      "bz": -2.86,
+      "wind_density": 1.49,
+      "tec": 17.609354987579945,
+      "hmf2": 252.7407839083291,
+      "temp": 18.6,
+      "humidity": 71,
+      "aqi": 25,
+      "bird_detections": 202,
       "bird_species": 11
     }
   ]
